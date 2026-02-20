@@ -1,0 +1,17 @@
+[
+  {
+    "titulo": "Turismo Sustentable",
+    "descripcion": "Descubre experiencias que respetan la naturaleza y fomentan la comunidad.",
+    "imagen": "img/turismo.jpg"
+  },
+  {
+    "titulo": "Educación Digital",
+    "descripcion": "Aprende habilidades tecnológicas con proyectos prácticos y accesibles.",
+    "imagen": "img/educacion.jpg"
+  },
+  {
+    "titulo": "Hospitalidad",
+    "descripcion": "Servicios inclusivos y memorables para visitantes de todo el mundo.",
+    "imagen": "img/hospitalidad.jpg"
+  }
+]
